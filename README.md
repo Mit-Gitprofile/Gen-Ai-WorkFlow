@@ -11,7 +11,7 @@
 
 ## 📸 Workflow Overview
 
-![Resume Analyzer GenAI Workflow](./Resume_Analyzer.png)
+![Resume Analyzer GenAI Workflow](https://raw.githubusercontent.com/Mit-Gitprofile/Gen-Ai-WorkFlow/6b0e53ff994ecb14c092c5c058d4b8c639134d44/Resume%20Analyzer.png)
 
 > The complete N8N automation pipeline — from form submission and PDF extraction to parallel AI analysis, merging, summarization, and Gmail delivery.
 
