@@ -11,7 +11,7 @@
 
 ## 📸 Workflow Overview
 
-![Resume Analyzer GenAI Workflow](./Screenshot_2026-05-12_164750.png)
+![Resume Analyzer GenAI Workflow](./Resume_Analyzer.png)
 
 > The complete N8N automation pipeline — from form submission and PDF extraction to parallel AI analysis, merging, summarization, and Gmail delivery.
 
